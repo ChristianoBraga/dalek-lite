@@ -1,0 +1,499 @@
+
+   Compiling proc-macro2 v1.0.106
+   Compiling unicode-ident v1.0.24
+   Compiling quote v1.0.44
+   Compiling version_check v0.9.5
+   Compiling typenum v1.19.0
+   Compiling verus_syn v0.0.0-2025-11-16-0050 (https://github.com/verus-lang/verus?rev=88f7396#88f7396e)
+   Compiling autocfg v1.5.0
+   Compiling verus_prettyplease v0.0.0-2025-11-16-0050 (https://github.com/verus-lang/verus?rev=88f7396#88f7396e)
+   Compiling hashbrown v0.12.3
+   Compiling semver v1.0.27
+   Compiling vstd v0.0.0-2026-01-11-0057 (https://github.com/verus-lang/verus?rev=88f7396#88f7396e)
+   Compiling cfg-if v1.0.4
+   Compiling cpufeatures v0.2.17
+   Compiling verus_builtin v0.0.0-2026-01-11-0057 (https://github.com/verus-lang/verus?rev=88f7396#88f7396e)
+   Compiling subtle v2.6.1
+   Compiling zeroize v1.8.2
+   Compiling generic-array v0.14.7
+   Compiling rustc_version v0.4.1
+   Compiling indexmap v1.9.3
+   Compiling curve25519-dalek v4.1.3 (/home/cbraga/Dropbox/BAIF/verilib/tests/dalek-lite/curve25519-dalek)
+   Compiling syn v2.0.116
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling digest v0.10.7
+   Compiling sha2 v0.10.9
+   Compiling synstructure v0.13.2
+   Compiling verus_state_machines_macros v0.0.0-2025-11-23-0053 (https://github.com/verus-lang/verus?rev=88f7396#88f7396e)
+   Compiling verus_builtin_macros v0.0.0-2025-12-07-0054 (https://github.com/verus-lang/verus?rev=88f7396#88f7396e)
+error[E0432]: unresolved import `core::marker::PointeeSized`
+ --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/cmp.rs:6:5
+  |
+6 | use core::marker::PointeeSized;
+  |     ^^^^^^^^^^^^^^------------
+  |     |             |
+  |     |             help: a similar name exists in the module: `PointerLike`
+  |     no `PointeeSized` in `marker`
+
+error[E0432]: unresolved import `core::marker::PointeeSized`
+ --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/core.rs:2:5
+  |
+2 | use core::marker::PointeeSized;
+  |     ^^^^^^^^^^^^^^------------
+  |     |             |
+  |     |             help: a similar name exists in the module: `PointerLike`
+  |     no `PointeeSized` in `marker`
+
+error[E0432]: unresolved import `core::marker::PointeeSized`
+ --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/default.rs:2:5
+  |
+2 | use core::marker::PointeeSized;
+  |     ^^^^^^^^^^^^^^------------
+  |     |             |
+  |     |             help: a similar name exists in the module: `PointerLike`
+  |     no `PointeeSized` in `marker`
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+  --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:91:43
+   |
+91 | pub ghost struct PtrData<T: core::marker::PointeeSized> {
+   |                                           ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+  --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+   |
+   = note: similarly named trait `PointerLike` defined here
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:150:23
+    |
+150 | impl<T: core::marker::PointeeSized> View for *mut T {
+    |                       ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:161:43
+    |
+161 | pub assume_specification<T: core::marker::PointeeSized>[ <*mut T as PartialEq<*mut T>>::eq ](
+    |                                           ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:170:23
+    |
+170 | impl<T: core::marker::PointeeSized> View for *const T {
+    |                       ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:184:43
+    |
+184 | pub assume_specification<T: core::marker::PointeeSized>[ <*const T as PartialEq<*const T>>::eq ](
+    |                                           ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:305:57
+    |
+305 | pub uninterp spec fn ptr_mut_from_data<T: core::marker::PointeeSized>(data: PtrData<T>) -> *mut T;
+    |                                                         ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:311:49
+    |
+311 | pub open spec fn ptr_from_data<T: core::marker::PointeeSized>(data: PtrData<T>) -> *const T {
+    |                                                 ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:355:24
+    |
+355 |     T: ::core::marker::PointeeSized + core::ptr::Pointee<Metadata = ()>,
+    |                        ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:363:22
+    |
+363 |     T: core::marker::PointeeSized + core::ptr::Pointee<Metadata = ()>,
+    |                      ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:376:22
+    |
+376 |     T: core::marker::PointeeSized + core::ptr::Pointee<Metadata = ()>,
+    |                      ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:384:22
+    |
+384 |     T: core::marker::PointeeSized + core::ptr::Pointee<Metadata = ()>,
+    |                      ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:549:59
+    |
+549 |             pub open spec fn spec_addr<T: ::core::marker::PointeeSized>(p: *$mu T) -> usize { p@.addr }
+    |                                                           ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+...
+574 | pointer_specs!(ptr_mut_specs, ptr_mut_from_data, mut);
+    | ----------------------------------------------------- in this macro invocation
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+    |
+    = note: this error originates in the macro `pointer_specs` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:553:57
+    |
+553 |             pub assume_specification<T: ::core::marker::PointeeSized>[<*$mu T>::addr](p: *$mu T) -> (addr: usize)
+    |                                                         ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+...
+574 | pointer_specs!(ptr_mut_specs, ptr_mut_from_data, mut);
+    | ----------------------------------------------------- in this macro invocation
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+    |
+    = note: this error originates in the macro `pointer_specs` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:558:64
+    |
+558 |             pub open spec fn spec_with_addr<T: ::core::marker::PointeeSized>(p: *$mu T, addr: usize) -> *$mu T {
+    |                                                                ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+...
+574 | pointer_specs!(ptr_mut_specs, ptr_mut_from_data, mut);
+    | ----------------------------------------------------- in this macro invocation
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+    |
+    = note: this error originates in the macro `pointer_specs` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:564:57
+    |
+564 |             pub assume_specification<T: ::core::marker::PointeeSized>[<*$mu T>::with_addr](p: *$mu T, addr: usize) -> (q: *$mu T)
+    |                                                         ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+...
+574 | pointer_specs!(ptr_mut_specs, ptr_mut_from_data, mut);
+    | ----------------------------------------------------- in this macro invocation
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+    |
+    = note: this error originates in the macro `pointer_specs` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:549:59
+    |
+549 |             pub open spec fn spec_addr<T: ::core::marker::PointeeSized>(p: *$mu T) -> usize { p@.addr }
+    |                                                           ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+...
+576 | pointer_specs!(ptr_const_specs, ptr_from_data, const);
+    | ----------------------------------------------------- in this macro invocation
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+    |
+    = note: this error originates in the macro `pointer_specs` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:553:57
+    |
+553 |             pub assume_specification<T: ::core::marker::PointeeSized>[<*$mu T>::addr](p: *$mu T) -> (addr: usize)
+    |                                                         ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+...
+576 | pointer_specs!(ptr_const_specs, ptr_from_data, const);
+    | ----------------------------------------------------- in this macro invocation
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+    |
+    = note: this error originates in the macro `pointer_specs` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:558:64
+    |
+558 |             pub open spec fn spec_with_addr<T: ::core::marker::PointeeSized>(p: *$mu T, addr: usize) -> *$mu T {
+    |                                                                ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+...
+576 | pointer_specs!(ptr_const_specs, ptr_from_data, const);
+    | ----------------------------------------------------- in this macro invocation
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+    |
+    = note: this error originates in the macro `pointer_specs` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/raw_ptr.rs:564:57
+    |
+564 |             pub assume_specification<T: ::core::marker::PointeeSized>[<*$mu T>::with_addr](p: *$mu T, addr: usize) -> (q: *$mu T)
+    |                                                         ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+...
+576 | pointer_specs!(ptr_const_specs, ptr_from_data, const);
+    | ----------------------------------------------------- in this macro invocation
+   --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+    |
+    = note: similarly named trait `PointerLike` defined here
+    |
+    = note: this error originates in the macro `pointer_specs` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `PointeeSized` in module `core::marker`
+  --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/clone.rs:32:47
+   |
+32 | pub assume_specification<'b, T: core::marker::PointeeSized, 'a>[ <&'b T as Clone>::clone ](
+   |                                               ^^^^^^^^^^^^ help: a trait with a similar name exists: `PointerLike`
+  --> /rustc/6b00bc3880198600130e1cf62b8f8a93494488cc/library/core/src/marker.rs:1047:1
+   |
+   = note: similarly named trait `PointerLike` defined here
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/core.rs:103:55
+    |
+103 |     type ExternalTraitSpecificationFor: core::marker::MetaSized;
+    |                                                       ^^^^^^^^^ not found in `core::marker`
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+  --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/ops.rs:22:9
+   |
+22 | /         $crate::vstd::prelude::verus! {
+23 | |             #[verifier::external_trait_specification]
+24 | |             #[verifier::external_trait_extension($spec_trait via $impl_trait)]
+25 | |             pub trait $extrait {
+...  |
+44 | |         }
+   | |_________^ not found in `core::marker`
+...
+76 | / def_un_ops_spec!(
+77 | |     core::ops::Neg,
+78 | |     ExNeg,
+79 | |     NegSpec,
+...  |
+84 | |     neg_spec
+85 | | );
+   | |_- in this macro invocation
+   |
+   = note: this error originates in the macro `$crate::vstd::prelude::verus` which comes from the expansion of the macro `def_un_ops_spec` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+  --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/ops.rs:22:9
+   |
+22 | /         $crate::vstd::prelude::verus! {
+23 | |             #[verifier::external_trait_specification]
+24 | |             #[verifier::external_trait_extension($spec_trait via $impl_trait)]
+25 | |             pub trait $extrait {
+...  |
+44 | |         }
+   | |_________^ not found in `core::marker`
+...
+87 | / def_un_ops_spec!(
+88 | |     core::ops::Not,
+89 | |     ExNot,
+90 | |     NotSpec,
+...  |
+95 | |     not_spec
+96 | | );
+   | |_- in this macro invocation
+   |
+   = note: this error originates in the macro `$crate::vstd::prelude::verus` which comes from the expansion of the macro `def_un_ops_spec` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/ops.rs:53:31
+    |
+53  |               pub trait $extrait<Rhs = Self> {
+    |                                 ^^^^^^^^^^^^ not found in `core::marker`
+...
+98  | / def_bin_ops_spec!(
+99  | |     core::ops::Add,
+100 | |     ExAdd,
+101 | |     AddSpec,
+...   |
+106 | |     add_spec
+107 | | );
+    | |_- in this macro invocation
+    |
+    = note: this error originates in the macro `def_bin_ops_spec` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/ops.rs:53:31
+    |
+53  |               pub trait $extrait<Rhs = Self> {
+    |                                 ^^^^^^^^^^^^ not found in `core::marker`
+...
+109 | / def_bin_ops_spec!(
+110 | |     core::ops::Sub,
+111 | |     ExSub,
+112 | |     SubSpec,
+...   |
+117 | |     sub_spec
+118 | | );
+    | |_- in this macro invocation
+    |
+    = note: this error originates in the macro `def_bin_ops_spec` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/ops.rs:53:31
+    |
+53  |               pub trait $extrait<Rhs = Self> {
+    |                                 ^^^^^^^^^^^^ not found in `core::marker`
+...
+120 | / def_bin_ops_spec!(
+121 | |     core::ops::Mul,
+122 | |     ExMul,
+123 | |     MulSpec,
+...   |
+128 | |     mul_spec
+129 | | );
+    | |_- in this macro invocation
+    |
+    = note: this error originates in the macro `def_bin_ops_spec` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/ops.rs:53:31
+    |
+53  |               pub trait $extrait<Rhs = Self> {
+    |                                 ^^^^^^^^^^^^ not found in `core::marker`
+...
+131 | / def_bin_ops_spec!(
+132 | |     core::ops::Div,
+133 | |     ExDiv,
+134 | |     DivSpec,
+...   |
+139 | |     div_spec
+140 | | );
+    | |_- in this macro invocation
+    |
+    = note: this error originates in the macro `def_bin_ops_spec` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/ops.rs:53:31
+    |
+53  |               pub trait $extrait<Rhs = Self> {
+    |                                 ^^^^^^^^^^^^ not found in `core::marker`
+...
+142 | / def_bin_ops_spec!(
+143 | |     core::ops::Rem,
+144 | |     ExRem,
+145 | |     RemSpec,
+...   |
+150 | |     rem_spec
+151 | | );
+    | |_- in this macro invocation
+    |
+    = note: this error originates in the macro `def_bin_ops_spec` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/ops.rs:53:31
+    |
+53  |               pub trait $extrait<Rhs = Self> {
+    |                                 ^^^^^^^^^^^^ not found in `core::marker`
+...
+153 | / def_bin_ops_spec!(
+154 | |     core::ops::BitAnd,
+155 | |     ExBitAnd,
+156 | |     BitAndSpec,
+...   |
+161 | |     bitand_spec
+162 | | );
+    | |_- in this macro invocation
+    |
+    = note: this error originates in the macro `def_bin_ops_spec` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/ops.rs:53:31
+    |
+53  |               pub trait $extrait<Rhs = Self> {
+    |                                 ^^^^^^^^^^^^ not found in `core::marker`
+...
+164 | / def_bin_ops_spec!(
+165 | |     core::ops::BitOr,
+166 | |     ExBitOr,
+167 | |     BitOrSpec,
+...   |
+172 | |     bitor_spec
+173 | | );
+    | |_- in this macro invocation
+    |
+    = note: this error originates in the macro `def_bin_ops_spec` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/ops.rs:53:31
+    |
+53  |               pub trait $extrait<Rhs = Self> {
+    |                                 ^^^^^^^^^^^^ not found in `core::marker`
+...
+175 | / def_bin_ops_spec!(
+176 | |     core::ops::BitXor,
+177 | |     ExBitXor,
+178 | |     BitXorSpec,
+...   |
+183 | |     bitxor_spec
+184 | | );
+    | |_- in this macro invocation
+    |
+    = note: this error originates in the macro `def_bin_ops_spec` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/ops.rs:53:31
+    |
+53  |               pub trait $extrait<Rhs = Self> {
+    |                                 ^^^^^^^^^^^^ not found in `core::marker`
+...
+186 | / def_bin_ops_spec!(
+187 | |     core::ops::Shl,
+188 | |     ExShl,
+189 | |     ShlSpec,
+...   |
+194 | |     shl_spec
+195 | | );
+    | |_- in this macro invocation
+    |
+    = note: this error originates in the macro `def_bin_ops_spec` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+error[E0405]: cannot find trait `MetaSized` in module `core::marker`
+   --> /home/cbraga/.cargo/git/checkouts/verus-e4ebf515fa1de14c/88f7396/source/vstd/std_specs/ops.rs:53:31
+    |
+53  |               pub trait $extrait<Rhs = Self> {
+    |                                 ^^^^^^^^^^^^ not found in `core::marker`
+...
+197 | / def_bin_ops_spec!(
+198 | |     core::ops::Shr,
+199 | |     ExShr,
+200 | |     ShrSpec,
+...   |
+205 | |     shr_spec
+206 | | );
+    | |_- in this macro invocation
+    |
+    = note: this error originates in the macro `def_bin_ops_spec` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+Some errors have detailed explanations: E0405, E0432.
+For more information about an error, try `rustc --explain E0405`.
+error: could not compile `vstd` (lib) due to 36 previous errors
